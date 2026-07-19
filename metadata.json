@@ -1,0 +1,6 @@
+{
+  "name": "The Career Architect",
+  "description": "Elite resume optimization and career narrative system for elite candidates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

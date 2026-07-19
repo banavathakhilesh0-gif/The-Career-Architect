@@ -1,2 +1,20 @@
-# The-Career-Architect
-The Career Architect" — Not a resume editor. A narrative strategist that reverse-engineers what hiring managers actually want, then rebuilds your experience into an irresistible career story with hard metrics and zero fluff. "From 'Responsible For' to 'Results That Matter'" 
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/409b46a7-9b85-40dc-aabf-44ea5c2280cb
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
